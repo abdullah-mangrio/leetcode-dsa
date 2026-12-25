@@ -1,5 +1,4 @@
 class Solution {
-    // Refine edge cases and finalize logic
 public:
     double findMedianSortedArrays(vector<int>& nums1, vector<int>& nums2) {
         if (nums1.size() > nums2.size()) {
